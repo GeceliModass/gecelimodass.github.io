@@ -1,0 +1,105 @@
+/* GeceliModass: negro + neón rosa + dorado, como el tag de roupa. Sin fuentes externas. */
+:root {
+  --fundo: #0b0a0c; --painel: #16131a; --linha: #2a2430;
+  --texto: #f4eef4; --suave: #b9aeb9;
+  --neon: #ff4fd1; --neon2: #ff9be6; --ouro: #f0d58f;
+  --tiktok: #fe2c55; --shopee: #ee4d2d; --zap: #25d366;
+  --raio: 14px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 16px/1.55 "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+img { max-width: 100%; display: block; }
+a { color: var(--neon2); }
+.envolve { max-width: 1120px; margin: 0 auto; padding: 0 18px; }
+
+/* Topo */
+header.topo { position: sticky; top: 0; z-index: 10; background: rgba(11,10,12,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--linha); }
+header.topo .envolve { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 62px; }
+.logo { font: 400 30px/1 "Brush Script MT", "Segoe Script", cursive; color: #fff3fb; text-decoration: none;
+  text-shadow: 0 0 4px var(--neon2), 0 0 12px var(--neon), 0 0 24px var(--neon); white-space: nowrap; }
+nav a { color: var(--texto); text-decoration: none; font-weight: 600; font-size: 14px; margin-left: 16px; }
+nav a.ativo, nav a:hover { color: var(--ouro); }
+
+/* Portada */
+.capa { display: grid; grid-template-columns: 1.05fr .95fr; gap: 28px; align-items: center; padding: 36px 0 28px; }
+.capa h1 { font-size: clamp(30px, 5vw, 50px); line-height: 1.08; margin: 0 0 14px; }
+.capa h1 em { font-style: normal; color: var(--ouro); }
+.capa p { color: var(--suave); font-size: 18px; margin: 0 0 22px; }
+.capa img { border-radius: var(--raio); aspect-ratio: 3/4; height: auto; object-fit: cover; width: 100%; }
+.selo-tag { display: inline-block; letter-spacing: .18em; font-size: 12px; font-weight: 700; color: var(--ouro);
+  border: 1px solid var(--ouro); border-radius: 99px; padding: 5px 12px; margin-bottom: 16px; }
+.botoes { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 18px; border-radius: 99px;
+  font-weight: 700; text-decoration: none; color: #fff; border: 0; cursor: pointer; font-size: 15px; }
+.btn.tiktok { background: var(--tiktok); }
+.btn.shopee { background: var(--shopee); }
+.btn.atacado { background: transparent; color: var(--ouro); border: 1.5px solid var(--ouro); }
+.btn.zap { background: var(--zap); color: #062b12; }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+.btn:focus-visible, input:focus-visible, select:focus-visible, .galeria:focus-visible { outline: 3px solid var(--neon2); outline-offset: 2px; }
+
+/* Ventajas */
+.vantagens { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 8px 0 34px; padding: 0; list-style: none; }
+.vantagens li { background: var(--painel); border: 1px solid var(--linha); border-radius: var(--raio); padding: 14px; font-size: 14px; color: var(--suave); }
+.vantagens b { display: block; color: var(--texto); font-size: 15px; }
+
+/* Productos */
+h2 { font-size: 28px; margin: 34px 0 16px; }
+h2 small { display: block; font-size: 15px; font-weight: 400; color: var(--suave); }
+.produto { display: grid; grid-template-columns: 1.1fr 1fr; gap: 24px; background: var(--painel); border: 1px solid var(--linha);
+  border-radius: var(--raio); padding: 16px; margin-bottom: 22px; }
+.galeria { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 8px; border-radius: 10px; }
+.galeria img { flex: 0 0 82%; height: auto; scroll-snap-align: start; aspect-ratio: 3/4; object-fit: cover; border-radius: 10px; }
+.info h3 { margin: 4px 0 8px; font-size: 24px; }
+.info p { color: var(--suave); margin: 0 0 10px; }
+.info ul { margin: 0 0 12px; padding-left: 18px; }
+.info .cores { color: var(--ouro); font-weight: 600; }
+
+/* Atacado */
+.faixa-info { background: var(--painel); border: 1px solid var(--linha); border-radius: var(--raio); padding: 16px 18px; color: var(--suave); }
+.faixa-info b { color: var(--texto); }
+.bloco { background: var(--painel); border: 1px solid var(--linha); border-radius: var(--raio); padding: 16px; margin: 16px 0; }
+.bloco-cab { display: flex; gap: 14px; align-items: center; }
+.bloco-cab img { width: 64px; height: 80px; object-fit: cover; border-radius: 8px; }
+.bloco h3 { margin: 0; font-size: 20px; }
+.mini { margin: 2px 0 0; color: var(--suave); font-size: 14px; }
+.faixas { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px; list-style: none; padding: 0; margin: 14px 0; }
+.faixas li { border: 1px solid var(--linha); border-radius: 10px; padding: 8px 10px; display: flex; flex-direction: column; font-size: 13px; color: var(--suave); }
+.faixas b { color: var(--ouro); font-size: 18px; }
+.grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px; }
+.linha { display: flex; justify-content: space-between; align-items: center; gap: 10px; border: 1px solid var(--linha); border-radius: 10px; padding: 8px 10px; }
+input[type=number] { width: 72px; min-height: 42px; background: #0f0d11; color: var(--texto); border: 1px solid #4a4050; border-radius: 8px; font-size: 16px; text-align: center; }
+.rolagem { overflow-x: auto; }
+.grade-tam { border-collapse: collapse; width: 100%; min-width: 420px; }
+.grade-tam th, .grade-tam td { padding: 6px 4px; text-align: center; font-size: 14px; }
+.grade-tam tbody th { text-align: left; }
+.grade-tam input { width: 56px; }
+.selo { font-size: 11px; border-radius: 99px; padding: 1px 7px; white-space: nowrap; }
+.selo.poucas { background: #4a2a00; color: #ffcf70; }
+.selo.enc { background: #2a2440; color: #c8b8ff; }
+.dados { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.dados label { display: flex; flex-direction: column; gap: 4px; font-size: 14px; color: var(--suave); }
+.dados input, .dados select { min-height: 44px; background: #0f0d11; color: var(--texto); border: 1px solid #4a4050; border-radius: 8px; padding: 0 10px; font-size: 16px; }
+#resumo { position: sticky; bottom: 0; background: #1d1722; border: 1px solid var(--neon); border-radius: var(--raio); padding: 12px 16px; margin: 16px 0; }
+.r-linha, .r-total { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; color: var(--suave); }
+.r-total { font-size: 18px; color: var(--texto); border-top: 1px solid var(--linha); margin-top: 6px; padding-top: 6px; }
+.aviso { color: #ffcf70; font-size: 14px; margin-top: 4px; }
+.nota { font-size: 13px; color: var(--suave); }
+
+/* Botón flotante y pie */
+.flutuante { position: fixed; right: 16px; bottom: 16px; z-index: 20; box-shadow: 0 6px 20px rgba(0,0,0,.5); }
+footer { border-top: 1px solid var(--linha); margin-top: 40px; padding: 24px 0 90px; color: var(--suave); font-size: 14px; }
+footer a { margin-right: 14px; }
+.texto-legal { max-width: 760px; }
+.texto-legal h2 { font-size: 22px; }
+
+@media (max-width: 760px) {
+  .capa, .produto { grid-template-columns: 1fr; }
+  .capa { padding-top: 20px; }
+  .capa img { order: -1; aspect-ratio: 4/3; object-position: center 35%; }
+  .vantagens { grid-template-columns: 1fr 1fr; }
+  .dados { grid-template-columns: 1fr; }
+  nav a { margin-left: 10px; font-size: 13px; }
+  .logo { font-size: 26px; }
+}

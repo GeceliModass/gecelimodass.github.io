@@ -1,4 +1,4 @@
-/* GeceliModass: negro + neón rosa + dorado, como el tag de roupa. Sin fuentes externas. */
+/* GeceliModass: preto + neon rosa + dourado, como a tag da roupa. */
 :root {
   --fundo: #0b0a0c; --painel: #16131a; --linha: #2a2430;
   --texto: #f4eef4; --suave: #b9aeb9;
@@ -21,7 +21,7 @@ header.topo .envolve { display: flex; align-items: center; justify-content: spac
 nav a { color: var(--texto); text-decoration: none; font-weight: 600; font-size: 14px; margin-left: 16px; }
 nav a.ativo, nav a:hover { color: var(--ouro); }
 
-/* Portada */
+/* Capa */
 .capa { display: grid; grid-template-columns: 1.05fr .95fr; gap: 28px; align-items: center; padding: 36px 0 28px; }
 .capa h1 { font-size: clamp(30px, 5vw, 50px); line-height: 1.08; margin: 0 0 14px; }
 .capa h1 em { font-style: normal; color: var(--ouro); }
@@ -39,12 +39,12 @@ nav a.ativo, nav a:hover { color: var(--ouro); }
 .btn:disabled { opacity: .45; cursor: not-allowed; }
 .btn:focus-visible, input:focus-visible, select:focus-visible, .galeria:focus-visible { outline: 3px solid var(--neon2); outline-offset: 2px; }
 
-/* Ventajas */
+/* Vantagens */
 .vantagens { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 8px 0 34px; padding: 0; list-style: none; }
 .vantagens li { background: var(--painel); border: 1px solid var(--linha); border-radius: var(--raio); padding: 14px; font-size: 14px; color: var(--suave); }
 .vantagens b { display: block; color: var(--texto); font-size: 15px; }
 
-/* Productos */
+/* Produtos */
 h2 { font-size: 28px; margin: 34px 0 16px; }
 h2 small { display: block; font-size: 15px; font-weight: 400; color: var(--suave); }
 .produto { display: grid; grid-template-columns: 1.1fr 1fr; gap: 24px; background: var(--painel); border: 1px solid var(--linha);
@@ -87,7 +87,7 @@ input[type=number] { width: 72px; min-height: 42px; background: #0f0d11; color: 
 .aviso { color: #ffcf70; font-size: 14px; margin-top: 4px; }
 .nota { font-size: 13px; color: var(--suave); }
 
-/* Botón flotante y pie */
+/* Botão flutuante e rodapé */
 .flutuante { position: fixed; right: 16px; bottom: 16px; z-index: 20; box-shadow: 0 6px 20px rgba(0,0,0,.5); }
 footer { border-top: 1px solid var(--linha); margin-top: 40px; padding: 24px 0 90px; color: var(--suave); font-size: 14px; }
 footer a { margin-right: 14px; }
@@ -103,3 +103,4 @@ footer a { margin-right: 14px; }
   nav a { margin-left: 10px; font-size: 13px; }
   .logo { font-size: 26px; }
 }
+.zap-rodape a { color: var(--zap); font-weight: 700; }

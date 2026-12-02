@@ -1,11 +1,11 @@
-// Datos del sitio GeceliModass (Depto 14). Lo mantiene web-catalogo-atacado.
-// Precios de atacado APROBADOS por el dueño el 02/12/2026 (DISENO.md §5).
+// Dados do site GeceliModass.
+// Preços de atacado aprovados em 02/12/2026.
 window.GECELI = {
-  // Número de WhatsApp de atacado (solo dígitos: 55 + DDD + número). Lo dio el dueño el 02/12/2026 (P2).
+  // WhatsApp do atacado (só números: 55 + DDD + número).
   whatsapp: "5511921139237",
   pedidoMinimo: 10,
   marketplaces: {
-    // Verificados 02/12/2026 con los links "Compartilhar" del dueño (Kit 3 duna, Kit 2 infantil, tienda Shopee).
+    // Links dos anúncios (conferidos em 02/12/2026).
     tiktokDuna: "https://www.tiktok.com/view/product/1737404845388498244",
     tiktokInfantil: "https://www.tiktok.com/view/product/1738277636090201412",
     tiktokMaeFilha: "https://www.tiktok.com/view/product/1738837169800054084",
@@ -33,12 +33,11 @@ window.GECELI = {
       tamanhos: ["4", "6", "8", "10", "12"],
       fotos: ["inf_rosa", "inf_amarelo", "inf_azul", "inf_detalhes", "inf_est_02"],
       varejo: "tiktokInfantil",
-      // Costo confirmado por el dueño 02/12/2026: R$ 16 (P1). Lucro/peça 9,64 / 7,73 / 5,82.
       faixas: [{ de: 10, preco: 27.90 }, { de: 30, preco: 25.90 }, { de: 60, preco: 23.90 }],
       revendaSugerida: 39.90
     }
   ],
   vitrineExtra: { nome: "Kit Mãe e Filha", resumo: "Mãe e filha combinando: 1 mini vestido duna + 1 vestido infantil.", fotos: ["mf_capa", "mf_arara"], varejo: "tiktokMaeFilha" },
-  // Lo genera exportar_estoque.ps1 en la etapa 3. Clave "duna|Vermelho" o "infantil|Rosa|4"; valores: poucas | encomenda (sin clave = disponível).
+  // Estoque: chave "duna|Vermelho" ou "infantil|Rosa|4"; valores: poucas | encomenda (sem chave = disponível).
   estoque: {}
 };

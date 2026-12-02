@@ -1,4 +1,4 @@
-// Calculadora de atacado: funciones puras (probadas en testes/) + interfaz de atacado.html.
+// Calculadora de atacado + tela de pedido (atacado.html).
 (function (G) {
   function brl(v) {
     var p = v.toFixed(2).split(".");
@@ -12,7 +12,7 @@
   }
 
   // pedido = { duna: {"Vermelho": 10, ...}, infantil: {"Rosa|4": 3, ...} }
-  // El tramo se calcula por modelo; el mínimo se cuenta sobre el total (se pueden mezclar).
+  // A faixa de preço é por modelo; o pedido mínimo conta o total (pode misturar).
   function calcular(pedido) {
     var linhas = [], totalPecas = 0, total = 0;
     G.produtos.forEach(function (p) {
@@ -47,15 +47,33 @@
     return t.join("\n");
   }
 
-  // Sin número configurado, wa.me deja elegir el contacto (solo para la vista previa).
+  // Link do WhatsApp com a mensagem pronta.
   function linkWhatsApp(texto) {
     var n = (G.whatsapp || "").replace(/\D/g, "");
     return "https://wa.me/" + n + "?text=" + encodeURIComponent(texto);
   }
 
-  G.atacado = { brl: brl, faixaPara: faixaPara, calcular: calcular, mensagem: mensagem, linkWhatsApp: linkWhatsApp };
+  // Número formatado: 5511921139237 -> (11) 92113-9237
+  function numeroVisivel() {
+    var n = (G.whatsapp || "").replace(/\D/g, "").replace(/^55/, "");
+    return n.length === 11 ? "(" + n.slice(0, 2) + ") " + n.slice(2, 7) + "-" + n.slice(7) : n;
+  }
 
-  // ---------- Interfaz ----------
+  G.atacado = { brl: brl, faixaPara: faixaPara, calcular: calcular, mensagem: mensagem, linkWhatsApp: linkWhatsApp, numeroVisivel: numeroVisivel };
+
+  // Preenche os links e o número do WhatsApp do atacado em todas as páginas.
+  function preencherWhatsApp() {
+    var msg = "Olá, GeceliModass! Quero informações sobre o atacado.";
+    document.querySelectorAll("[data-zap]").forEach(function (a) {
+      a.href = linkWhatsApp(msg);
+      a.target = "_blank";
+      a.rel = "noopener";
+    });
+    document.querySelectorAll("[data-zap-num]").forEach(function (s) { s.textContent = numeroVisivel(); });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", preencherWhatsApp); else preencherWhatsApp();
+
+  // ---------- Tela ----------
   function selo(chave) {
     var e = (G.estoque || {})[chave];
     if (e === "poucas") return ' <span class="selo poucas">últimas peças</span>';

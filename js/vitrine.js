@@ -1,5 +1,5 @@
-// Vitrine: tarjetas de producto con galería y botones que llevan a TikTok Shop / Shopee.
-// El sitio NO vende varejo: todo botón de compra va al marketplace.
+// Vitrine: produtos com fotos e botões para comprar no TikTok Shop / Shopee.
+// O varejo é vendido só nos apps (TikTok Shop e Shopee).
 (function (G) {
   function cartao(p) {
     var m = G.marketplaces;

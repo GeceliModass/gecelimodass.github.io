@@ -14,7 +14,7 @@ window.GECELI = {
   produtos: [
     {
       id: "duna",
-      nome: "Mini vestido duna",
+      nome: "Vestido Curto Feminino Elastex Tecido Duna Não Amassa",
       resumo: "Tecido duna premium, elastex no busto e nas costas, alças de amarração com laço e saia com 2 babados.",
       detalhes: ["Tamanho único: veste do 38 ao 46", "Não amassa e não fica transparente", "Comprimento acima do joelho"],
       cores: ["Vermelho", "Preto", "Nude", "Vinho", "Azul marinho"],

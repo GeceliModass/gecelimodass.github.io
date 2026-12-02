@@ -30,17 +30,17 @@ window.GECELI = {
       id: "infantil",
       nome: "Vestido Infantil com Babado e Elastex",
       resumo: "Babado nos ombros, cintura com elastex e saia rodada com babado. Tecido leve e fresquinho para brincar o dia todo.",
-      detalhes: ["Tamanhos 4, 6, 8, 10 e 12", "Cintura com elastex: fácil de vestir", "Saia rodada com babado"],
+      detalhes: ["Tamanhos 4, 6, 8, 10 e 12", "Cintura com elastex franzido: fácil de vestir", "Saia rodada com babado"],
       cores: ["Amarelo", "Azul bebê", "Rosa"],
       corHex: { "Amarelo": "#f3d77a", "Azul bebê": "#a9c8ec", "Rosa": "#f2a7c3" },
       tamanhos: ["4", "6", "8", "10", "12"],
-      fotos: ["inf_rosa", "inf_amarelo", "inf_azul", "inf_detalhes", "inf_est_02"],
+      fotos: ["inf_rosa", "inf_amarelo", "inf_azul", "inf_detalhes", "inf_costas", "inf_rosa_festa"],
       varejo: "tiktokInfantil",
       faixas: [{ de: 10, preco: 27.90 }, { de: 30, preco: 25.90 }, { de: 60, preco: 23.90 }],
       revendaSugerida: 39.90
     }
   ],
-  vitrineExtra: { nome: "Kit Mãe e Filha", resumo: "Mãe e filha combinando: 1 vestido curto de duna + 1 vestido infantil. O presente perfeito.", detalhes: ["Vestido adulto do 38 ao 46", "Infantil do 4 ao 12", "Combinações de cores à sua escolha"], fotos: ["mf_capa", "mf_arara"], varejo: "tiktokMaeFilha" },
+  vitrineExtra: { nome: "Kit Mãe e Filha", resumo: "Mãe e filha combinando: 1 vestido curto de duna + 1 vestido infantil. O presente perfeito.", detalhes: ["Vestido adulto do 38 ao 46", "Infantil do 4 ao 12", "Combinações de cores à sua escolha"], fotos: ["mf_estudio", "mf_capa", "mf_marina"], varejo: "tiktokMaeFilha" },
   // Estoque: chave "duna|Vermelho" ou "infantil|Rosa|4"; valores: poucas | encomenda (sem chave = disponível).
   estoque: {}
 };

@@ -103,7 +103,7 @@
         });
         h += "</div>";
       } else {
-        h += '<div class="rolagem"><table class="grade-tam"><thead><tr><th>Cor / Tam.</th>' +
+        h += '<div class="rolagem"><table class="grade-tam"><thead><tr><th>Cor / Tamanho</th>' +
           p.tamanhos.map(function (t) { return "<th>" + t + "</th>"; }).join("") + "</tr></thead><tbody>";
         p.cores.forEach(function (c) {
           h += "<tr><th>" + c + "</th>" + p.tamanhos.map(function (t) {

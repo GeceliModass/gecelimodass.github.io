@@ -40,7 +40,7 @@ window.GECELI = {
       revendaSugerida: 39.90
     }
   ],
-  vitrineExtra: { nome: "Kit Mãe e Filha", resumo: "Mãe e filha combinando: 1 vestido curto de duna + 1 vestido infantil. O presente perfeito.", detalhes: ["Vestido adulto do 38 ao 46", "Infantil do 4 ao 12", "Combinações de cores à sua escolha"], fotos: ["mf_estudio", "mf_capa", "mf_marina"], varejo: "tiktokMaeFilha" },
+  vitrineExtra: { nome: "Kit Mãe e Filha", resumo: "Mãe e filha combinando: 1 vestido curto de duna + 1 vestido infantil. O presente perfeito.", detalhes: ["Vestido adulto do 38 ao 46", "Infantil do 4 ao 12", "Combinações de cores à sua escolha"], fotos: ["mf_capa", "mf_jardim"], varejo: "tiktokMaeFilha" },
   // Estoque: chave "duna|Vermelho" ou "infantil|Rosa|4"; valores: poucas | encomenda (sem chave = disponível).
   estoque: {}
 };

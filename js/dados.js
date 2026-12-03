@@ -19,7 +19,7 @@ window.GECELI = {
       detalhes: ["Tamanho único: veste do 38 ao 46", "Não amassa e não fica transparente", "Elastex no busto e nas costas", "Comprimento acima do joelho"],
       cores: ["Vermelho", "Preto", "Nude", "Vinho", "Azul marinho"],
       corHex: { "Vermelho": "#b3121f", "Preto": "#111111", "Nude": "#d8b79c", "Vinho": "#5c1325", "Azul marinho": "#1b2a4a" },
-      fotoCor: { "Vermelho": "duna_c_vermelho", "Preto": "duna_c_preto", "Nude": "duna_c_nude", "Vinho": "duna_c_vinho", "Azul marinho": "duna_c_azul_marinho" },
+      fotoCor: { "Vermelho": "duna_c_hero", "Preto": "duna_c_preto", "Nude": "duna_c_nude", "Vinho": "duna_c_vinho", "Azul marinho": "duna_c_azul_marinho" },
       tamanhos: null,
       fotos: ["duna_c_hero", "duna_c_nude", "duna_c_vinho", "duna_c_azul_marinho", "duna_c_costas", "duna_5cores", "duna_detalhe", "duna_c_kit3", "duna_vermelho", "duna_preto"],
       varejo: "tiktokDuna",

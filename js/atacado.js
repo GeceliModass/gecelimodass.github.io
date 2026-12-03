@@ -99,14 +99,14 @@
       if (!p.tamanhos) {
         h += '<div class="grade">';
         p.cores.forEach(function (c) {
-          h += '<label class="linha"><span>' + c + selo(p.id + "|" + c) + "</span>" + campo(p, c, p.nome + " " + c) + "</label>";
+          h += '<label class="linha"><span translate="no">' + c + selo(p.id + "|" + c) + "</span>" + campo(p, c, p.nome + " " + c) + "</label>";
         });
         h += "</div>";
       } else {
         h += '<div class="rolagem"><table class="grade-tam"><thead><tr><th>Cor / Tamanho</th>' +
           p.tamanhos.map(function (t) { return "<th>" + t + "</th>"; }).join("") + "</tr></thead><tbody>";
         p.cores.forEach(function (c) {
-          h += "<tr><th>" + c + "</th>" + p.tamanhos.map(function (t) {
+          h += '<tr><th translate="no">' + c + "</th>" + p.tamanhos.map(function (t) {
             return "<td>" + campo(p, c + "|" + t, p.nome + " " + c + " tamanho " + t) + selo(p.id + "|" + c + "|" + t) + "</td>";
           }).join("") + "</tr>";
         });

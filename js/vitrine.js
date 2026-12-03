@@ -7,7 +7,7 @@
     if (!p.cores || !p.corHex) return "";
     return '<div class="amostras" aria-label="Cores disponíveis">' + p.cores.map(function (c) {
       return '<span class="amostra" title="' + c + '" style="background:' + p.corHex[c] + '"></span>';
-    }).join("") + "<small>" + p.cores.join(" · ") + "</small></div>";
+    }).join("") + '<small translate="no">' + p.cores.join(" · ") + "</small></div>";
   }
 
   function cartao(p) {
@@ -33,7 +33,7 @@
       '<img src="fotos/' + p.fotoCor[c] + '.jpg" alt="Vestido curto de duna ' + c.toLowerCase() + '" loading="lazy">' +
       '<span class="ver">Comprar</span>' +
       '<span class="cor-num">0' + (i + 1) + '</span>' +
-      '<span class="cor-nome"><span class="amostra" style="background:' + p.corHex[c] + '"></span>' + c + "</span></a>";
+      '<span class="cor-nome" translate="no"><span class="amostra" style="background:' + p.corHex[c] + '"></span>' + c + "</span></a>";
   }
 
   // Animação suave ao rolar a página

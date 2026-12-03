@@ -19,9 +19,9 @@ window.GECELI = {
       detalhes: ["Tamanho único: veste do 38 ao 46", "Não amassa e não fica transparente", "Elastex no busto e nas costas", "Comprimento acima do joelho"],
       cores: ["Vermelho", "Preto", "Nude", "Vinho", "Azul marinho"],
       corHex: { "Vermelho": "#b3121f", "Preto": "#111111", "Nude": "#d8b79c", "Vinho": "#5c1325", "Azul marinho": "#1b2a4a" },
-      fotoCor: { "Vermelho": "duna_vermelho", "Preto": "duna_preto", "Nude": "duna_nude", "Vinho": "duna_vinho", "Azul marinho": "duna_azul_marinho" },
+      fotoCor: { "Vermelho": "duna_c_vermelho", "Preto": "duna_c_preto", "Nude": "duna_c_nude", "Vinho": "duna_c_vinho", "Azul marinho": "duna_c_azul_marinho" },
       tamanhos: null,
-      fotos: ["duna_5cores", "duna_vermelho", "duna_costas", "duna_preto", "duna_nude", "duna_vinho", "duna_azul_marinho", "duna_detalhe", "duna_kit3", "duna_kit4"],
+      fotos: ["duna_c_hero", "duna_c_nude", "duna_c_vinho", "duna_c_azul_marinho", "duna_c_costas", "duna_5cores", "duna_detalhe", "duna_c_kit3", "duna_vermelho", "duna_preto"],
       varejo: "tiktokDuna",
       faixas: [{ de: 10, preco: 31.90 }, { de: 30, preco: 28.90 }, { de: 60, preco: 26.90 }, { de: 120, preco: 24.90 }],
       revendaSugerida: 49.90

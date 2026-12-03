@@ -11,32 +11,48 @@
 <meta property="og:description" content="Tecido duna premium com elastex. Não amassa e não fica transparente. 5 cores. Varejo e atacado.">
 <meta property="og:image" content="https://www.gecelimodass.com.br/fotos/duna_5cores.jpg">
 <meta property="og:locale" content="pt_BR">
-<meta name="theme-color" content="#0a0909">
-<link rel="stylesheet" href="css/estilo.css?v=6">
+<meta name="theme-color" content="#0b0a0a">
+<link rel="preload" as="image" href="fotos/duna_c_hero.jpg">
+<link rel="stylesheet" href="css/estilo.css?v=7">
 </head>
 <body>
 <div class="aviso-topo">Coleção Verão 2026 · Tamanho único do 38 ao 46 · Atacado a partir de 10 peças</div>
 <header class="topo"><div class="envolve">
   <a class="logo" href="index.html">GeceliModass</a>
-  <nav><a class="ativo" href="index.html">Vitrine</a><a href="#secao-cores">Cores</a><a href="atacado.html">Atacado</a></nav>
+  <nav><a class="ativo" href="index.html">Vitrine</a><a href="#secao-cores">Cores</a><a href="#secao-kits">Kits</a><a href="atacado.html">Atacado</a></nav>
 </div></header>
 
 <section class="hero">
-  <img src="fotos/duna_5cores.jpg" alt="Cinco modelos com o vestido curto de duna nas cores vermelho, preto, nude, vinho e azul marinho" width="1080" height="1446">
-  <div class="envolve">
-    <span class="rotulo">Coleção Verão 2026</span>
-    <h1>O vestido que <em>veste do 38 ao 46</em></h1>
-    <p>Tecido duna premium com elastex no busto e nas costas. Não amassa, não fica transparente e valoriza as curvas.</p>
-    <div class="botoes">
-      <a class="btn ouro" id="cta-tiktok" data-tiktok="tiktokDuna" href="#produtos" target="_blank" rel="noopener">Comprar agora</a>
-      <a class="btn contorno" href="#secao-cores">Ver as 5 cores</a>
+  <div class="envolve hero-grade">
+    <div class="hero-texto">
+      <span class="rotulo">Coleção Verão 2026</span>
+      <h1>O vestido que <em>veste do <span class="nw">38 ao 46</span></em></h1>
+      <p>Tecido duna premium com elastex no busto e nas costas. Não amassa, não fica transparente e valoriza as curvas.</p>
+      <div class="botoes">
+        <a class="btn ouro" id="cta-tiktok" data-tiktok="tiktokDuna" href="#produtos" target="_blank" rel="noopener">Comprar agora</a>
+        <a class="btn contorno" href="#secao-cores">Ver as 5 cores</a>
+      </div>
+      <ul class="hero-provas">
+        <li><b>Não amassa</b><span>da mala direto para o corpo</span></li>
+        <li><b>Não fica transparente</b><span>duna encorpada e opaca</span></li>
+        <li><b>5 cores</b><span>para montar o seu kit</span></li>
+      </ul>
+    </div>
+    <div class="hero-fotos">
+      <figure class="hero-principal"><img src="fotos/duna_c_hero.jpg" alt="Modelo com o vestido curto de duna vermelho em um terraço de frente para o mar" width="1200" height="1608"></figure>
+      <figure class="hero-segunda"><img src="fotos/duna_c_preto.jpg" alt="Modelo com o vestido curto de duna preto em um terraço com vista para a cidade" width="900" height="1206"></figure>
+      <div class="selo-giro" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><defs><path id="circulo" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+          <text><textPath href="#circulo">TAMANHO ÚNICO · VESTE DO 38 AO 46 · </textPath></text></svg>
+        <span>38<i>–</i>46</span>
+      </div>
     </div>
   </div>
 </section>
 
 <div class="faixa-corrida" aria-hidden="true"><div>
-  <span>Não amassa</span><i>✦</i><span>Não fica transparente</span><i>✦</i><span>Elastex no busto e nas costas</span><i>✦</i><span>Tamanho único 38 ao 46</span><i>✦</i><span>Fabricação própria</span><i>✦</i>
-  <span>Não amassa</span><i>✦</i><span>Não fica transparente</span><i>✦</i><span>Elastex no busto e nas costas</span><i>✦</i><span>Tamanho único 38 ao 46</span><i>✦</i><span>Fabricação própria</span><i>✦</i>
+  <span>Não amassa</span><i>✦</i><span>Não fica transparente</span><i>✦</i><span>Elastex no busto e nas costas</span><i>✦</i><span>Tamanho único do 38 ao 46</span><i>✦</i><span>Fabricação própria</span><i>✦</i>
+  <span>Não amassa</span><i>✦</i><span>Não fica transparente</span><i>✦</i><span>Elastex no busto e nas costas</span><i>✦</i><span>Tamanho único do 38 ao 46</span><i>✦</i><span>Fabricação própria</span><i>✦</i>
 </div></div>
 
 <main>
@@ -44,9 +60,8 @@
     <div class="envolve">
       <div class="titulo-secao revela">
         <span class="rotulo">Escolha a sua</span>
-        <h2 class="serif">Cinco cores, um caimento perfeito</h2>
+        <h2>Cinco cores, <em>um caimento perfeito</em></h2>
         <p>Toque na cor para comprar com pagamento e entrega garantidos pelo TikTok Shop.</p>
-        <div class="filete"></div>
       </div>
       <div class="cores-grid" id="cores"></div>
     </div>
@@ -54,36 +69,66 @@
 
   <section class="secao clara">
     <div class="envolve detalhes">
-      <div class="foto revela"><img src="fotos/duna_costas.jpg" alt="Costas do vestido com elastex e alças de amarração com laço" loading="lazy"></div>
+      <div class="detalhes-fotos revela">
+        <img class="f1" src="fotos/duna_c_costas.jpg" alt="Costas do vestido com elastex e alças de amarração com laço" loading="lazy">
+        <img class="f2" src="fotos/duna_c_elastex.jpg" alt="Detalhe do elastex no busto e do laço da alça do vestido" loading="lazy">
+      </div>
       <div class="revela">
         <span class="rotulo">Os detalhes fazem a diferença</span>
-        <h2>Feito para vestir bem, do primeiro ao último uso</h2>
+        <h2>Feito para vestir bem, <em>do primeiro ao último uso</em></h2>
         <ol class="lista-num">
           <li><div><b>Elastex no busto e nas costas</b><span>Ajusta ao corpo sem apertar, do 38 ao 46.</span></div></li>
           <li><div><b>Tecido duna premium</b><span>Não amassa e não fica transparente: vai da mala direto para o corpo.</span></div></li>
           <li><div><b>Alças de amarração com laço</b><span>Você regula a altura e deixa o look do seu jeito.</span></div></li>
           <li><div><b>Saia com 2 babados</b><span>Movimento leve e comprimento acima do joelho.</span></div></li>
         </ol>
-        <a class="btn ouro" data-tiktok="tiktokDuna" href="#produtos" target="_blank" rel="noopener">Quero o meu</a>
+        <a class="btn escuro" data-tiktok="tiktokDuna" href="#produtos" target="_blank" rel="noopener">Quero o meu</a>
       </div>
     </div>
   </section>
 
-  <section class="secao" id="produtos-secao">
+  <section class="numeros">
+    <div class="envolve">
+      <div class="revela"><b>38<small>–</small>46</b><span>Tamanho único</span></div>
+      <div class="revela"><b>5</b><span>Cores de verão</span></div>
+      <div class="revela"><b>2</b><span>Babados na saia</span></div>
+      <div class="revela"><b>10</b><span>Peças no atacado</span></div>
+    </div>
+  </section>
+
+  <section class="secao" id="secao-kits">
+    <div class="envolve">
+      <div class="titulo-secao revela">
+        <span class="rotulo">Monte seu kit</span>
+        <h2>Um para cada ocasião, <em>todos do seu jeito</em></h2>
+        <p>Kits de 2, 3 ou 4 vestidos com as cores que você escolher, no TikTok Shop e na Shopee.</p>
+      </div>
+      <div class="kits">
+        <figure class="kit k-grande revela"><img src="fotos/duna_c_kit3_amigas.jpg" alt="Três amigas com os vestidos vermelho, preto e nude em um jardim tropical" loading="lazy"><figcaption><span>Kit 3 cores</span>Para você e as amigas</figcaption></figure>
+        <figure class="kit revela"><img src="fotos/duna_c_kit2.jpg" alt="Duas amigas com os vestidos vermelho e preto no calçadão da praia" loading="lazy"><figcaption><span>Kit 2 cores</span>Dia e noite</figcaption></figure>
+        <figure class="kit revela"><img src="fotos/duna_c_kit4.jpg" alt="Quatro modelos com os vestidos vermelho, preto, nude e vinho em uma escadaria colorida" loading="lazy"><figcaption><span>Kit 4 cores</span>O verão inteiro</figcaption></figure>
+      </div>
+      <div class="botoes centro revela">
+        <a class="btn ouro" data-tiktok="tiktokDuna" href="#produtos" target="_blank" rel="noopener">Montar meu kit no TikTok Shop</a>
+        <a class="btn contorno" data-shopee href="#produtos" target="_blank" rel="noopener">Ver na Shopee</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao vitrine" id="produtos-secao">
     <div class="envolve">
       <div class="titulo-secao revela">
         <span class="rotulo">Vitrine</span>
-        <h2 class="serif">Nossos vestidos</h2>
+        <h2>Nossos <em>vestidos</em></h2>
         <p>Para comprar 1 peça ou kits, use o TikTok Shop ou a Shopee: pagamento e entrega com a garantia do aplicativo.</p>
-        <div class="filete"></div>
       </div>
       <div id="produtos"></div>
-      <p class="nota">Imagens ilustrativas; as cores podem variar levemente conforme a tela.</p>
+      <p class="nota centro">Imagens ilustrativas; as cores podem variar levemente conforme a tela.</p>
     </div>
   </section>
 
   <section class="chamada-atacado">
-    <img src="fotos/duna_kit4.jpg" alt="" loading="lazy">
+    <img src="fotos/duna_c_5cores.jpg" alt="" loading="lazy">
     <div class="envolve revela">
       <span class="rotulo">Para revendedoras e lojistas</span>
       <h2>Revenda GeceliModass <em>a partir de R$ 24,90</em> por peça</h2>
@@ -96,11 +141,11 @@
   </section>
 </main>
 
-<a class="btn zap flutuante" data-zap href="atacado.html">WhatsApp do atacado</a>
+<a class="btn zap flutuante" data-zap href="atacado.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp do atacado</span></a>
 
 <footer><div class="envolve">
   <div>
-    <span class="logo" style="font-size:30px">GeceliModass</span>
+    <span class="logo">GeceliModass</span>
     <p>Vestidos de duna e infantis com fabricação própria. Varejo pelo TikTok Shop e pela Shopee; atacado direto com a gente.</p>
   </div>
   <div>
@@ -117,8 +162,8 @@
   <p class="copy">© 2026 GeceliModass · www.gecelimodass.com.br</p>
 </div></footer>
 
-<script src="js/dados.js?v=6"></script>
-<script src="js/atacado.js?v=6"></script>
-<script src="js/vitrine.js?v=6"></script>
+<script src="js/dados.js?v=7"></script>
+<script src="js/atacado.js?v=7"></script>
+<script src="js/vitrine.js?v=7"></script>
 </body>
 </html>

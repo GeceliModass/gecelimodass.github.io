@@ -28,10 +28,11 @@
       "</div></div></article>";
   }
 
-  function cartaoCor(p, c) {
-    return '<a class="cor-card revela" href="' + m[p.varejo] + '" target="_blank" rel="noopener" aria-label="Comprar ' + p.nome + " " + c + ' no TikTok Shop">' +
+  function cartaoCor(p, c, i) {
+    return '<a class="cor-card revela" style="--i:' + i + '" href="' + m[p.varejo] + '" target="_blank" rel="noopener" aria-label="Comprar ' + p.nome + " " + c + ' no TikTok Shop">' +
       '<img src="fotos/' + p.fotoCor[c] + '.jpg" alt="Vestido curto de duna ' + c.toLowerCase() + '" loading="lazy">' +
       '<span class="ver">Comprar</span>' +
+      '<span class="cor-num">0' + (i + 1) + '</span>' +
       '<span class="cor-nome"><span class="amostra" style="background:' + p.corHex[c] + '"></span>' + c + "</span></a>";
   }
 
@@ -48,12 +49,19 @@
   function montar() {
     var duna = G.produtos[0];
     var cores = document.getElementById("cores");
-    if (cores) cores.innerHTML = duna.cores.map(function (c) { return cartaoCor(duna, c); }).join("");
+    if (cores) cores.innerHTML = duna.cores.map(function (c, i) { return cartaoCor(duna, c, i); }).join("");
     var caixa = document.getElementById("produtos");
     if (caixa) caixa.innerHTML = G.produtos.map(cartao).join("") + cartao(G.vitrineExtra);
     document.querySelectorAll("[data-tiktok]").forEach(function (a) { a.href = m[a.getAttribute("data-tiktok")]; });
     document.querySelectorAll("[data-shopee]").forEach(function (a) { a.href = m.shopee; });
     revelar();
+    // Topo fica sólido depois de rolar um pouco
+    var topo = document.querySelector("header.topo");
+    if (topo) {
+      var marcar = function () { topo.classList.toggle("rolou", window.scrollY > 40); };
+      window.addEventListener("scroll", marcar, { passive: true });
+      marcar();
+    }
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", montar); else montar();
 })(window.GECELI);

@@ -15,7 +15,7 @@ window.GECELI = {
     {
       id: "duna",
       nome: "Vestido Curto Feminino Elastex Tecido Duna Não Amassa",
-      resumo: "Tecido duna premium com elastex no busto e nas costas, alças de amarração com laço e saia com 2 babados. Leve, fresco e pronto para qualquer ocasião.",
+      resumo: "Tecido duna premium com elastex no busto e nas costas, alças de amarração com laço e saia com 1 babado. Leve, fresco e pronto para qualquer ocasião.",
       detalhes: ["Tamanho único: veste do 38 ao 46", "Não amassa e não fica transparente", "Elastex no busto e nas costas", "Comprimento acima do joelho"],
       cores: ["Vermelho", "Preto", "Nude", "Vinho", "Azul marinho"],
       corHex: { "Vermelho": "#b3121f", "Preto": "#111111", "Nude": "#d8b79c", "Vinho": "#5c1325", "Azul marinho": "#1b2a4a" },
